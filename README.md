@@ -1,0 +1,2 @@
+# Vex V5 Competiton - Autonomous Ball Retrieval
+These programs were created for the default [Vex V5 Clawbot](https://www.vexrobotics.com/v5-classroom-starter-kit.html), which, in this competition, was tasked with the retrieval of racquetballs formulated into a pyramid (12 blue balls in the bottom layer, 6 blue balls in the middle layer, and 2 red balls at the top layer). This was **not** an official competition layout and the challenge was not provided by VEX Robotics.
